@@ -1,0 +1,3 @@
+- Bugün dosya işlemlerini öğrendim.
+- Dosya işlemlerini tekrar ettim
+- Append konusunu da öğrendim
